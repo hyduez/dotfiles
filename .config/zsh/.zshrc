@@ -1,4 +1,4 @@
-export TERM=xterm
+export TERM=xterm-256color
 
 source $XDG_DATA_HOME/zplug/init.zsh
 
@@ -63,3 +63,5 @@ export PATH=$HOME/.local/bin:$PATH
 
 
 export PATH=$PATH:/home/paulov/.spicetify
+
+. "$HOME/.local/share/../bin/env"

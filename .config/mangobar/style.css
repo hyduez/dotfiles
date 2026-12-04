@@ -1,11 +1,10 @@
 * {
   font-family: CaskaydiaCove Nerd Font;
   font-size: 12px;
-  /* font-weight: bold; */
 }
 
 #bar {
-  background-color: none;
+  background: none;
   margin-top: 2px;
   margin-left: 2px;
   margin-right: 2px;
@@ -49,12 +48,16 @@
 #custom-temperature,
 #custom-memory,
 #custom-netspeed {
-  padding: 0px 3px;
-  padding-left: 6px;
+  padding: 0 6px;
+  padding-left: 10px;
   color: #ffffff;
   background-color: #030303;
   border-radius: 10px;
   margin: 2px 3px;
+}
+
+#custom-lock {
+  padding: 0 10px;
 }
 
 #clock {
