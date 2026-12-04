@@ -60,8 +60,6 @@ source <(jj util completion zsh)
 [ -s "/home/paulov/.local/share/bun/_bun" ] && source "/home/paulov/.local/share/bun/_bun"
 
 export PATH=$HOME/.local/bin:$PATH
-
-
 export PATH=$PATH:/home/paulov/.spicetify
 
 . "$HOME/.local/share/../bin/env"

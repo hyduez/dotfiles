@@ -11,6 +11,7 @@ return {
     {
         'nyoom-engineering/oxocarbon.nvim',
         name = 'oxocarbon',
+        build = false,
         config = function()
             vim.cmd('colorscheme oxocarbon')
             vim.api.nvim_set_hl(0, 'Normal', { bg = 'none' })
